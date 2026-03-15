@@ -1,0 +1,12 @@
+{
+  "name": "node-js-basics",
+  "version": "1.0.0",
+  "description": "It is a Javascript Runtime Environment\r It is used for server side programming.\r //outside browser js can be runned with the help of js",
+  "license": "ISC",
+  "author": "karan",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
